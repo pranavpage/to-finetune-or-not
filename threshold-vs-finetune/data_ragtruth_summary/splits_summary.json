@@ -1,0 +1,31 @@
+{
+  "built_from": "data_ragtruth (RAGTruth@c103204b)",
+  "seed": 0,
+  "splits": {
+    "train": {
+      "n": 4656,
+      "n_sources": 792,
+      "failure_rate": 0.296
+    },
+    "label_budget_50": {
+      "n": 50,
+      "n_sources": 50,
+      "failure_rate": 0.32
+    },
+    "label_budget_200": {
+      "n": 200,
+      "n_sources": 188,
+      "failure_rate": 0.305
+    },
+    "test_summary": {
+      "n": 892,
+      "n_sources": 150,
+      "failure_rate": 0.22
+    },
+    "test_qa": {
+      "n": 874,
+      "n_sources": 150,
+      "failure_rate": 0.153
+    }
+  }
+}

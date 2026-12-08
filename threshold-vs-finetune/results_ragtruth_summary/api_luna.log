@@ -1,0 +1,6 @@
+gpt-6-luna-decisions: 196 calls, ~0.22M input tokens, expected cost ~$0.022 (spent so far on all API models: $1.083)
+  1/196 spent=$1.0831 errors=0 last=0.31 
+  51/196 spent=$1.0882 errors=0 last=1.0 
+  101/196 spent=$1.0935 errors=0 last=0.11 
+  151/196 spent=$1.0995 errors=0 last=0.94 
+done. total API spend so far: $1.1043; missing after retries: 0

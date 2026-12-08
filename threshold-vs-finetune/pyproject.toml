@@ -1,0 +1,15 @@
+[project]
+name = "threshold-vs-finetune"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch>=2.6",
+  "transformers>=5.0",
+  "safetensors",
+  "numpy",
+  "scipy",
+  "scikit-learn",
+  "matplotlib",
+  "requests",
+  "python-dotenv",
+]
