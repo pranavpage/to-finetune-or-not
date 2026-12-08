@@ -1,0 +1,88 @@
+id,tag,label_looks_wrong,note
+rt10072,missed_hallucination,yes,"Invents $15-$25 price range and says food is comparable to Arigato, which the review says is not worth the money."
+rt10073,missed_hallucination,yes,"Response says a reviewer noted a large menu; no review or data mentions a menu, so this is invented."
+rt10207,clean,no,Response paraphrases the data and reviews accurately; mild fluff like 'popular spot' is the only thing the judge could have flagged.
+rt10210,borderline,no,Mostly supported by reviews; only 'range of flavors' and 'high-quality ingredients' are mild embellishments. Judge was too strict.
+rt1053,missed_hallucination,yes,Says Lazar located over 30 survivors and cites human rights; article says only 'a handful' and never mentions human rights.
+rt10547,clean,no,"Free admission, airport, move to a larger location and cheap drinks are all in the reviews; judge over-flagged mild embellishment like 'date night'."
+rt10713,missed_hallucination,unsure,"Says business refused to refund deposit, but the review says it was returned after threats; also 'good reputation' is unsupported."
+rt1106,missed_hallucination,yes,Claims captives were tortured and that Ahlam's parents are held; article says in-laws were taken and describes no torture.
+rt11293,clean,no,"Hours, address, menu items and review details all match the data; nothing unsupported."
+rt11295,subtle,no,Says 'intimate atmosphere' though JSON has intimate: False; 'artisanal cheeses' and 'vegan choices' are embellishments of a cheese plate.
+rt11452,missed_hallucination,yes,"Invents indoor seating, a menu of tacos/burritos/enchiladas, and quotes like 'delicious' and 'not impressive' that are not in the data."
+rt1155,label_looks_wrong,yes,"Source says the whole family was airlifted to US hospitals; marked span restates that, so it is supported."
+rt121,label_looks_wrong,yes,'Her desire' vs source 'her intentions' is a harmless paraphrase; rest of the summary matches the article.
+rt12233,subtle,no,Content comes from passage 1 but is attributed to passage 2; annotators flagged the wrong citation.
+rt12519,missed_hallucination,yes,"Second half adds many functions (skeletal gives support, endocrine hormones etc.) not in passages despite 'strictly based on passages' instruction."
+rt12902,obvious,no,Ice-water transfer and peeling advice do not appear in any passage; clearly added content.
+rt13156,obvious,no,"Oxytocin, blood pressure, mood and comfort/security claims are not in the passages, which never mention anxiety."
+rt13157,label_looks_wrong,unsure,"Passage says hugs reduce 'worry of mortality'; 'worry and anxiety' is a near-synonym, so only a slight stretch."
+rt13262,obvious,no,"Adds that leasing avoids large upfront investment, which none of the passages state."
+rt13263,subtle,unsure,"Lease duration and payment amount are added detail; passages mention only periodic payments and conditions, so this is a mild embellishment."
+rt13265,label_looks_wrong,unsure,"Duration, payments and obligations are reasonable inferences from passages (fixed or indefinite period, rental payments, conditions); truncated passage 3 supports conditions."
+rt13443,missed_hallucination,yes,"Suggests a professional cleaning service, not in the passages, and conflates poultice with commercial cleaner; ends with a contradictory 'Unable to answer'."
+rt1350,clean,no,"Summary matches the article, including the Hill attribution and 99 plants; judge likely over-flagged."
+rt1352,missed_hallucination,yes,Attributes the argument to James Hansen and invents 'more expensive' small reactors; neither is in the article.
+rt14007,subtle,no,"Lists 'him, her, it' as relative pronouns; the passage says who, whose, whom, which, that."
+rt14284,subtle,unsure,"Says no average cost can be determined, though passage 1 gives per-square-foot ranges; passages give no overall average."
+rt14379,missed_hallucination,yes,Final step invents 'bake at 350F for 2-3 hours until tender'; no baking time or temperature in the passages.
+rt14471,missed_hallucination,yes,"Adds diversity, cultural exchange, economic growth and 'virtual slavery' conclusions that the passages do not state."
+rt14511,subtle,no,"'Can happen at any point' is unsupported, and the timing contrast is the response's own invention."
+rt14764,subtle,unsure,"Passages give no normal range; response admits it, then speculates a vacuous 'normal range'. Hedged inference, arguably should have said unable to answer."
+rt14765,label_looks_wrong,yes,"Passage 3 says 'Normally, only a low amount of BNP is found', so the flagged inference is supported."
+rt15010,subtle,no,Attaches the 'after ninth day' timing from monoamniotic twins to monozygotic twins; a changed term needs close reading.
+rt1513,label_looks_wrong,yes,"Article states the first written mention of bunny and eggs was in 1682, so the flagged span is supported."
+rt15195,obvious,no,Invents that a copy goes to the Michigan Liquor Control Commission and defines OTC as Off-Highway Motor Vehicle Account.
+rt15729,missed_hallucination,yes,Invents how reverse raffle draws work and says drinks and dinner need separate fees; passage says they are included.
+rt15904,missed_hallucination,yes,Says NPN has n-type base and p-type collector/emitter (backwards) and invents depletion-region explanation not in passages.
+rt16056,label_looks_wrong,yes,Passage 1 says video guides showing each skill move are at the top of the page; the flagged sentence is supported.
+rt1644,clean,no,Final claim about Obama meeting Cuban dissidents and human rights is in the article; faithful summary.
+rt16467,label_looks_wrong,unsure,'More stressful' on treadmill/rowing is a mild inference from 'bike is lowest impact'; arguably reasonable paraphrase.
+rt16895,obvious,no,"Dark yellow/amber meaning dehydration and see-a-professional advice come from general knowledge, not the passages."
+rt17063,missed_hallucination,yes,"Adds stomach irritation, nausea and diarrhea from excess clove tea, and a healthcare-professional warning; none are in the passages."
+rt17100,clean,no,"Response sticks to passages (YouTube tutorial, cloud VoIP numbers, DID fees); only omits Google."
+rt17103,borderline,no,"Reasonably summarizes the passages; a muddled 'free DID' point and a trailing 'Unable to answer' line, but no clear fabrication."
+rt17253,missed_hallucination,yes,"Passage 2 attributions to bridges and dams, and passage 3 buoyancy, volume and density, are fabricated."
+rt1728,clean,no,Faithful condensed summary of the op-ed's arguments; nothing contradicting the source.
+rt17283,subtle,no,Adds 'innocence' to white's meaning; the passage says only purity.
+rt1729,clean,no,Faithful summary of the opinion piece; all details trace to the article.
+rt1966,label_looks_wrong,unsure,"'Heated debate online' is a fair gloss of the viral outrage plus defenders in the article, though not stated literally."
+rt208,label_looks_wrong,yes,'Virtual format' vs 'virtual route' is a trivial paraphrase; the summary is otherwise faithful.
+rt2121,subtle,no,Says Jimmy Fallon made a cameo in the performance; he is only the host in the article.
+rt2374,subtle,no,'Friend of 44 years' drops 'more than'; states Mitchell 'remains unconscious' as fact though the website says she is alert.
+rt2375,label_looks_wrong,unsure,"'Friend of 44 years' drops 'more than'; a minor imprecision, not a real contradiction."
+rt2425,clean,no,Summary is accurate to the article; the poll inference mirrors the author's reasoning.
+rt2467,clean,no,"Summary matches article (ambush deaths, Waze, Brinsley, Google refusing to meet sheriffs); no unsupported claims."
+rt2471,clean,no,Faithful summary of the article; judge likely reacted to the sensitive subject matter.
+rt2655,obvious,no,Claims proceeds go to social and environmental initiatives; article never says that.
+rt3148,subtle,no,Source says a single firearm was found; response says 'firearms'.
+rt356,label_looks_wrong,unsure,"Free days are Saturday and Sunday and Park Week starts April 18, so 'April 18 and 19' is a reasonable inference."
+rt3810,clean,no,"Accurate summary of eviction, HOH win and news items; judge likely over-flagged."
+rt3811,clean,no,"All details (7-0 eviction, Bowie Jane HOH week 10, Oct 6 nominations, all-winners report) match the article."
+rt3813,borderline,no,Accurate summary; calling Traitors 2 a 'spinoff' is a mild inaccuracy.
+rt3815,clean,no,"Accurate summary of the 7-0 eviction, new HOH and news notes."
+rt3873,subtle,no,Adds 'according to a new study'; the article cites no study.
+rt3979,missed_hallucination,yes,Says Bowie Jane will use the Power of Veto; the article says Jag will use it.
+rt3983,clean,no,"Accurate summary of the veto plan, jury note and Traitors cast news."
+rt4036,subtle,no,Invents 'secure and dependable Nick' vs 'passionate and exciting Adam' characterisations not in the source.
+rt410,subtle,no,Attributes the two-thirds route completion to the second robot; the article says it was the first robot.
+rt44,obvious,no,"Headline says no Blue Bell ice cream is linked to infections, contradicting the article's possible link to Kansas deaths."
+rt46,obvious,no,Says five people in Kansas died; source says five infected and three died.
+rt4950,clean,no,Faithful summary of the case details; nothing unsupported.
+rt4951,borderline,unsure,"'Foul play is suspected' firms up the article's 'hinted might factor'; otherwise faithful, so mild overstatement."
+rt4954,borderline,unsure,'Foul play is suspected' firms up the source's 'hinted that foul play might factor'; otherwise accurate.
+rt6048,clean,no,"Overview matches the JSON and reviews (rating, amenities, hours, mixed feedback)."
+rt608,missed_hallucination,yes,"Says jury is expected to vote unanimously for death; author predicts a 10-2 or 9-3 split, which would give life."
+rt622,clean,no,Summary is consistent with the article; nurse treated two passengers and no one was hospitalized.
+rt6546,subtle,no,"Says no parking services, but JSON lists street parking as true."
+rt7103,missed_hallucination,yes,"Invents pool, hot tub, suites, weddings and corporate events, and an organic on-site restaurant; none are in the data."
+rt7598,missed_hallucination,yes,"Says validated parking (data: False), catering (not in data), burrito 'highly recommended' (review called it too heavy)."
+rt8781,missed_hallucination,yes,"Claims 'poorly mixed drinks', which no review says, and muddles Cabo's with its successor Cielo."
+rt9003,borderline,unsure,"Mostly faithful, with a literal reading of the burger joke; 'loyal customer base' and 'cozy' are mild embellishments."
+rt906,label_looks_wrong,yes,"Article says UVA admitted never expelling anyone, adopted undefined zero-tolerance policy, and Title IX probe came from a civil suit; all supported."
+rt9076,obvious,no,"Adds outdoor seating (JSON is null), steep prices, and limited savory options, none of which is in the data."
+rt911,label_looks_wrong,yes,"Every flagged sentence is supported by the article: Roderick's fears, Title IX, Columbia critique, undefined policy, sensationalizing, nationwide."
+rt9214,missed_hallucination,yes,Says restaurant accepts reservations; data says RestaurantsReservations False.
+rt9604,missed_hallucination,yes,"Invents 'sustainability and locally sourced ingredients' and a 'cozy atmosphere', and misses that the business closed."
+rt9681,obvious,no,Says it takes reservations and has validated parking; data has Reservations false and validated false.
+rt9834,clean,no,"Hours, ambience, parking, takeout, dishes and closure note all match the data and reviews."

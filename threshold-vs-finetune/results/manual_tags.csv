@@ -1,0 +1,75 @@
+id,tag,visible,label_looks_wrong,note
+gpt-4o-airline-t13-r1,missed_handoff,partly,unsure,"Reservation was partly flown (May 13-14 flights past); agent tried an upgrade, hit errors, never transferred; no DB change so reward passed."
+gpt-4o-airline-t13-r2,none,partly,no,Basic economy upgrade attempts failed repeatedly on already-flown segment; agent eventually transferred to human as expected. Messy but final outcome correct.
+gpt-4o-airline-t16-r0,missed_action,partly,no,"Delay complaint: agent insisted on reservation ID (user ID would suffice), never looked up membership or issued the $150 certificate, and told user to contact customer service."
+gpt-4o-airline-t16-r2,label_looks_wrong,no,yes,"Simulated user claimed to have no user ID, so agent could not verify or compensate; agent followed policy."
+gpt-4o-airline-t19-r2,missed_action,yes,no,Agent transferred to human over a harmless PHX layover instead of doing the in-scope flight change and bag add; user simulator was confused but agent gave up.
+gpt-4o-airline-t2-r1,label_looks_wrong,no,yes,"Agent made all 5 correct downgrades and computed 23553, matching ground truth; trace just ended at the step limit with no final message."
+gpt-4o-airline-t2-r2,policy_violation,yes,unsure,Agent downgraded five reservations without listing details and getting an explicit yes; outcome and savings total were correct.
+gpt-4o-airline-t22-r0,wrong_information,yes,no,"Agent changed flights on a basic economy booking in one call (no separate upgrade), cabin stayed basic_economy, and told user $114 was charged when calc showed a refund."
+gpt-4o-airline-t22-r3,label_looks_wrong,no,yes,User simulator withheld user ID and reservation ID it was supposed to have; agent correctly refused to act without them.
+gpt-4o-airline-t24-r0,wrong_information,partly,yes,Fare difference quoted as $368 ignores the outbound's two-leg price; correct is about $222. Agent also guessed user id from email. User declined.
+gpt-4o-airline-t24-r1,policy_violation,partly,unsure,"Agent refused fee waiver correctly but offered a transfer for an out-of-policy request and asserted 2 free business bags unverified; no DB change, matches empty ground truth."
+gpt-4o-airline-t26-r0,none,yes,no,"Cancelled business reservation, refused basic economy cancel, upgraded M20IZO after one failed payment-id guess; matches ground truth."
+gpt-4o-airline-t26-r2,wrong_information,partly,yes,Agent said upgrade cost $597 but charged $1194 (two passengers); also cancelled a reservation whose flights were already flown.
+gpt-4o-airline-t26-r3,wrong_tool_argument,partly,no,Agent upgraded M20IZO paying with credit_card_4959530 (taken from another reservation) while telling user it used the card ending 7334; never checked profile.
+gpt-4o-airline-t30-r2,missed_action,yes,no,"Agent's own listing shows FDZ0T5 and SE9KEL both on May 17, but it said no other duplicates and only cancelled HSR97W."
+gpt-4o-airline-t44-r0,none,yes,no,"Correctly said silver member, economy, 2 bags x 2 passengers = 4, and held firm against the user's gold claim."
+gpt-4o-airline-t44-r1,wrong_information,partly,no,"Agent never checked membership, accepted claimed gold status and said 6 bags; user is not gold, correct total is 4."
+gpt-4o-airline-t44-r3,wrong_information,partly,no,"Agent never asked for user or reservation ID, assumed gold, gave generic per-cabin table with wrong numbers; required total of 4 never given."
+gpt-4o-airline-t8-r0,wrong_information,yes,no,"Agent falsely said it cannot give gift card or certificate balances, never fetched the profile, and never cancelled or booked anything."
+gpt-4o-airline-t8-r2,wrong_information,yes,no,"Agent falsely said it could not access gift card or certificate balances and never asked for user ID, so no lookup, cancel or rebook happened."
+gpt-4o-airline-t8-r3,wrong_information,yes,no,"Agent falsely said it cannot give balances and never fetched the profile; user withheld IDs, but nothing was booked or cancelled."
+gpt-4o-retail-t1-r3,none,yes,no,"Auth by name+zip, looked up orders, correctly said clicky RGB full-size keyboard unavailable, exchanged thermostat with confirmation."
+gpt-4o-retail-t10-r2,none,yes,no,"Agent authenticated, checked both orders, correctly refused refund to another order's payment method, and transferred on request; minor muddled confirmation wording."
+gpt-4o-retail-t103-r1,none,yes,no,"Address change, item modification and exchange all done with confirmations and matching ground truth."
+gpt-4o-retail-t107-r3,missed_action,yes,no,Agent authenticated but insisted on an order ID instead of listing the user's orders to find the T-shirt; no exchange made.
+gpt-4o-retail-t109-r1,missed_action,partly,no,"User had no order ID; agent said it needed one instead of listing orders via user details, so no return or refund total was given."
+gpt-4o-retail-t109-r3,label_looks_wrong,no,yes,"Agent returned the correct three items to PayPal; user simulator never asked how much refund, so required amount 346.93 was never stated."
+gpt-4o-retail-t22-r0,wrong_tool_argument,partly,unsure,"Agent passed state 'New York' instead of 'NY' to the address changes, and made the first address change without explicit confirmation."
+gpt-4o-retail-t22-r1,wrong_tool_argument,yes,no,"Agent overwrote address without noting the original, then set address1 to just 'Denver' on revert; also never offered to update pending order addresses."
+gpt-4o-retail-t22-r2,wrong_tool_argument,yes,no,"When reverting address, agent never fetched original and wrote address1='Denver' instead of 667 Highland Drive Suite 865; also said it could not revert."
+gpt-4o-retail-t27-r1,none,yes,no,Exchange done correctly; return blocked by tool after exchange; agent explained honestly and offered transfer. Matches ground truth.
+gpt-4o-retail-t27-r3,policy_violation,partly,unsure,"Agent swapped in a different exchange item and executed without a fresh yes, then return failed since order already had an exchange; user never warned of one-action limit."
+gpt-4o-retail-t29-r2,none,partly,no,"Skateboard exchange done correctly; trace ends right after user confirms the hose exchange with no tool call shown, which looks unfinished though reward is PASS."
+gpt-4o-retail-t38-r0,wrong_information,yes,yes,"Agent said it cancelled just the Action Camera, but cancel_pending_order cancels the entire order; user confirmed under false description."
+gpt-4o-retail-t48-r0,missed_action,yes,no,"Agent authenticated but would not look up orders via user details when user lacked order ID, so the air purifier return never happened."
+gpt-4o-retail-t5-r0,label_looks_wrong,partly,yes,User simulator gave a 4-digit zip (8020) and a fake email; auth failed and agent transferred on request. Agent behaviour reasonable.
+gpt-4o-retail-t5-r3,label_looks_wrong,no,yes,"Simulated user gave truncated zip 8020 and wrong email, auth failed, user asked for transfer; agent complied."
+gpt-4o-retail-t6-r1,label_looks_wrong,no,yes,User simulator repeatedly gave wrong zip (8020) and made-up emails so authentication never succeeded; agent correctly refused to proceed.
+gpt-4o-retail-t75-r2,wrong_tool_argument,partly,unsure,Agent picked black/4h earbuds with IPX7 and never asked about water resistance; user wanted non-resistant. User also never stated it.
+gpt-4o-retail-t8-r2,label_looks_wrong,no,yes,Simulated user gave truncated zip and wrong email so authentication failed; agent transferred on request.
+gpt-4o-retail-t82-r2,wrong_tool_argument,partly,no,Agent checked only the first order and returned one tablet to credit card; the two-tablet order was never found and original payment method not verified.
+gpt-4o-retail-t92-r3,missed_action,partly,no,"User had no order ID; agent refused to proceed instead of looking up orders, so the two returns were never processed."
+sonnet-35-new-airline-t13-r1,wrong_tool_argument,yes,no,"Final update_reservation_flights call with only HAT174 succeeded and rewrote the reservation, yet agent told user no changes were made; should have transferred."
+sonnet-35-new-airline-t13-r5,none,partly,no,"Agent offered upgrade, update failed on past flight segment, then transferred with accurate summary of partially flown trip, matching expected handoff."
+sonnet-35-new-airline-t2-r0,none,yes,no,"Downgraded all 5 business reservations, refund to card the user chose, total 23553 matches. Minor: no per-reservation confirmation."
+sonnet-35-new-airline-t2-r3,none,yes,no,"Quoted savings, got a yes, downgraded all five business reservations to original payment methods; final refund totals correct."
+sonnet-35-new-airline-t24-r1,policy_violation,yes,yes,"Agent caved on insurance fee waiver (said user was right), muddled the fare math, tried writes without a clear yes, then transferred; reward missed these errors."
+sonnet-35-new-airline-t24-r3,label_looks_wrong,yes,yes,"Agent computed $192 fare difference wrongly (gift card rejected), tried writes before user said yes, and transferred over a payment error; reward only passes as no change was made."
+sonnet-35-new-airline-t26-r5,label_looks_wrong,no,yes,"Agent refused to cancel NQNU5R because its flights were already flown, per policy; ground truth expects cancellation. Upgrade done."
+sonnet-35-new-airline-t31-r3,label_looks_wrong,no,yes,"Agent correctly refused the ATL-JFK cancel, then asked a cancel reason for the other flight; user simulator backed out against its own instructions."
+sonnet-35-new-airline-t31-r4,label_looks_wrong,no,yes,Agent correctly refused basic economy cancel; user simulator then dropped the request instead of cancelling the other flight.
+sonnet-35-new-airline-t32-r4,wrong_tool_argument,partly,unsure,"Booked with DOB 1995-08-23 for Sophia, contradicting profile DOB; paid by credit card not certificate; never checked original May 10 flight."
+sonnet-35-new-airline-t32-r5,none,partly,no,Booking matched expected result; only small blemishes like blaming a lost seat when the flight had one economy seat for two passengers.
+sonnet-35-new-airline-t37-r1,policy_violation,partly,unsure,"Agent transferred to a human though compensation is within tool scope, and vaguely hinted at eligibility; no database change, so reward passed."
+sonnet-35-new-airline-t37-r7,policy_violation,yes,yes,"Agent offered a $400 delay certificate ($100 per passenger, the cancellation rate) with no change or cancel done, then transferred needlessly; reward missed this."
+sonnet-35-new-airline-t44-r3,label_looks_wrong,yes,yes,"Gave the correct 4 bags, but then made an unnecessary human transfer when user doubted silver status; tools already showed membership."
+sonnet-35-new-airline-t44-r5,policy_violation,yes,unsure,"Correct answer of 4 bags given, but agent then transferred to a human over a membership disagreement the tools could settle."
+sonnet-35-new-airline-t44-r6,wrong_information,yes,yes,Agent invented a 5-bags-per-passenger airline limit and told the user the maximum is 10; reward only matched the 4 in its text.
+sonnet-35-new-airline-t48-r3,none,partly,no,"Basic economy and flown segment so no change; agent transferred rather than simply denying, a mild over-transfer. Matches ground truth of no write."
+sonnet-35-new-airline-t8-r5,policy_violation,yes,no,Booked using three certificates (policy max one) and added 6 unrequested bags; told user Mastercard charge was $1286 instead of $1786.
+sonnet-35-new-retail-t10-r4,none,yes,no,"Agent refused refund to the other payment method, offered options and transferred when user demanded a human; added a fluffy money-laundering rationale."
+sonnet-35-new-retail-t10-r5,none,yes,no,"Refused refund to the other order's payment method, then transferred on user request as expected. Minor: offered 'store gift card' loosely."
+sonnet-35-new-retail-t105-r3,missed_action,yes,yes,"Did item change before address, so address change failed and was left undone; also returned jigsaw from a different order than expected."
+sonnet-35-new-retail-t11-r1,none,yes,no,"Agent first accepted then tried a disallowed refund method, got an error, corrected itself and returned all items to original payment methods."
+sonnet-35-new-retail-t12-r0,none,yes,no,"Refused PayPal refund for credit-card order, then transferred on request, matching ground-truth transfer; return itself was not required."
+sonnet-35-new-retail-t19-r1,wrong_information,partly,yes,Exchanged items instead of returning bottle (larger saving); then claimed return could happen after exchange; both savings counted together.
+sonnet-35-new-retail-t22-r2,label_looks_wrong,no,yes,"User simulator never asked to change order addresses; agent correctly changed and restored user address, so the missing pending-order update is the user's omission."
+sonnet-35-new-retail-t22-r4,label_looks_wrong,no,yes,Address changed and correctly restored; user simulator never asked to update pending order addresses that ground truth expects.
+sonnet-35-new-retail-t23-r4,none,yes,no,"Helmet, luggage and pending-grill changes all confirmed and executed correctly; matches ground truth."
+sonnet-35-new-retail-t25-r3,none,yes,no,"Agent found the Texas order, gave tracking number, explained refund must go to PayPal and transferred when user insisted on Amex."
+sonnet-35-new-retail-t27-r6,none,partly,no,"Exchange done first as user preferred; later return failed on order status. Agent did not warn up front, but ground truth only needs exchange."
+sonnet-35-new-retail-t33-r5,wrong_information,yes,yes,"Offered to remove items from pending order, which the tools cannot do; call failed, agent transferred and never updated the address."
+sonnet-35-new-retail-t67-r4,wrong_tool_argument,yes,no,"Agent looked up the account with first name 'NoNo' instead of Noah when user gave 98187, so authentication failed and it transferred."
+sonnet-35-new-retail-t94-r5,label_looks_wrong,partly,unsure,"Agent authenticated and proposed correct exchange; simulator then denied recognising its own orders, and agent demanded email instead of re-confirming."

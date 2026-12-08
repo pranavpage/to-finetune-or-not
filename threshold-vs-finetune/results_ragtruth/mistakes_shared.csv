@@ -1,0 +1,27 @@
+id,test_set,label,direction,auto_tags,in_top10_lists
+rt12233,A_qa_summary,1,FN,Evident Conflict,2
+rt3873,A_qa_summary,1,FN,Evident Baseless Info,2
+rt13263,A_qa_summary,1,FN,Evident Baseless Info,1
+rt13265,A_qa_summary,1,FN,Evident Baseless Info,1
+rt13366,A_qa_summary,1,FN,Evident Conflict,0
+rt16467,A_qa_summary,1,FN,Evident Baseless Info,1
+rt12435,A_qa_summary,1,FN,Evident Conflict,0
+rt14511,A_qa_summary,1,FN,Evident Baseless Info,1
+rt4588,A_qa_summary,1,FN,Evident Baseless Info,0
+rt5392,A_qa_summary,1,FN,Evident Baseless Info,0
+rt2456,A_qa_summary,1,FN,Evident Conflict,0
+rt4036,A_qa_summary,1,FN,Subtle Baseless Info,1
+rt2247,A_qa_summary,1,FN,Evident Conflict,0
+rt3951,A_qa_summary,0,FP,,0
+rt1352,A_qa_summary,0,FP,,1
+rt10362,B_data2txt,0,FP,,0
+rt7103,B_data2txt,0,FP,,2
+rt10068,B_data2txt,0,FP,,0
+rt10818,B_data2txt,0,FP,,0
+rt17101,A_qa_summary,0,FP,,0
+rt5736,B_data2txt,0,FP,,0
+rt2738,A_qa_summary,0,FP,,0
+rt1106,A_qa_summary,0,FP,,1
+rt6140,B_data2txt,0,FP,,0
+rt9582,B_data2txt,0,FP,,0
+rt14997,A_qa_summary,0,FP,,0

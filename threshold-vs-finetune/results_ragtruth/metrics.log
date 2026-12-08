@@ -1,0 +1,95 @@
+A_qa_summary Q   raw@0.50  n=1766 miss=0 AUROC=0.524 [0.489,0.561] AP=0.212 t=0.500 P=0.19 R=0.96 F1=0.31 Brier=0.707
+A_qa_summary Q   tuned_N50 n=1766 miss=0 AUROC=0.524 [0.489,0.561] AP=0.212 t=0.248 P=0.18 R=0.54 F1=0.27 Brier=0.169
+A_qa_summary Q   tuned_N200 n=1766 miss=0 AUROC=0.524 [0.489,0.561] AP=0.212 t=0.251 P=0.18 R=0.94 F1=0.31 Brier=0.160
+A_qa_summary Q4  raw@0.50  n=1766 miss=0 AUROC=0.684 [0.652,0.715] AP=0.317 t=0.500 P=0.23 R=0.88 F1=0.37 Brier=0.501
+A_qa_summary Q4  tuned_N50 n=1766 miss=0 AUROC=0.684 [0.652,0.715] AP=0.317 t=0.198 P=0.22 R=0.92 F1=0.36 Brier=0.147
+A_qa_summary Q4  tuned_N200 n=1766 miss=0 AUROC=0.684 [0.652,0.715] AP=0.317 t=0.186 P=0.21 R=0.98 F1=0.34 Brier=0.150
+A_qa_summary T   raw@0.50  n=1766 miss=0 AUROC=0.625 [0.592,0.656] AP=0.252 t=0.500 P=0.22 R=0.04 F1=0.07 Brier=0.186
+A_qa_summary T   tuned_N50 n=1766 miss=0 AUROC=0.625 [0.592,0.656] AP=0.252 t=0.230 P=0.20 R=0.94 F1=0.33 Brier=0.154
+A_qa_summary T   tuned_N200 n=1766 miss=0 AUROC=0.625 [0.592,0.656] AP=0.252 t=0.244 P=0.20 R=0.93 F1=0.33 Brier=0.157
+A_qa_summary J   raw@0.50  n=1766 miss=0 AUROC=0.924 [0.903,0.942] AP=0.755 t=0.500 P=0.44 R=0.94 F1=0.60 Brier=0.166
+A_qa_summary J   tuned_N50 n=1766 miss=0 AUROC=0.924 [0.903,0.942] AP=0.755 t=0.442 P=0.66 R=0.76 F1=0.70 Brier=0.082
+A_qa_summary J   tuned_N200 n=1766 miss=0 AUROC=0.924 [0.903,0.942] AP=0.755 t=0.393 P=0.65 R=0.79 F1=0.72 Brier=0.080
+A_qa_summary O   raw@0.50  n=1766 miss=0 AUROC=0.893 [0.871,0.914] AP=0.615 t=0.500 P=0.44 R=0.88 F1=0.59 Brier=0.185
+A_qa_summary O   tuned_N50 n=1766 miss=0 AUROC=0.893 [0.871,0.914] AP=0.615 t=0.317 P=0.60 R=0.68 F1=0.64 Brier=0.101
+A_qa_summary O   tuned_N200 n=1766 miss=0 AUROC=0.893 [0.871,0.914] AP=0.615 t=0.314 P=0.65 R=0.62 F1=0.63 Brier=0.099
+B_data2txt Q   raw@0.50  n=885 miss=0 AUROC=0.379 [0.342,0.415] AP=0.567 t=0.500 P=0.64 R=0.99 F1=0.77 Brier=0.355
+B_data2txt Q   tuned_N50 n=885 miss=0 AUROC=0.379 [0.342,0.415] AP=0.567 t=0.248 P=0.70 R=0.59 F1=0.64 Brier=0.365
+B_data2txt Q   tuned_N200 n=885 miss=0 AUROC=0.379 [0.342,0.415] AP=0.567 t=0.251 P=0.64 R=0.99 F1=0.78 Brier=0.364
+B_data2txt Q4  raw@0.50  n=885 miss=0 AUROC=0.796 [0.763,0.828] AP=0.849 t=0.500 P=0.66 R=0.99 F1=0.79 Brier=0.312
+B_data2txt Q4  tuned_N50 n=885 miss=0 AUROC=0.796 [0.763,0.828] AP=0.849 t=0.198 P=0.66 R=0.99 F1=0.79 Brier=0.329
+B_data2txt Q4  tuned_N200 n=885 miss=0 AUROC=0.796 [0.763,0.828] AP=0.849 t=0.186 P=0.64 R=1.00 F1=0.78 Brier=0.293
+B_data2txt T   raw@0.50  n=885 miss=0 AUROC=0.629 [0.593,0.669] AP=0.751 t=0.500 P=0.84 R=0.19 F1=0.31 Brier=0.450
+B_data2txt T   tuned_N50 n=885 miss=0 AUROC=0.629 [0.593,0.669] AP=0.751 t=0.230 P=0.64 R=1.00 F1=0.78 Brier=0.379
+B_data2txt T   tuned_N200 n=885 miss=0 AUROC=0.629 [0.593,0.669] AP=0.751 t=0.244 P=0.64 R=1.00 F1=0.78 Brier=0.340
+B_data2txt J   raw@0.50  n=885 miss=0 AUROC=0.924 [0.906,0.940] AP=0.953 t=0.500 P=0.74 R=0.97 F1=0.84 Brier=0.155
+B_data2txt J   tuned_N50 n=885 miss=0 AUROC=0.924 [0.906,0.940] AP=0.953 t=0.442 P=0.86 R=0.89 F1=0.88 Brier=0.111
+B_data2txt J   tuned_N200 n=885 miss=0 AUROC=0.924 [0.906,0.940] AP=0.953 t=0.393 P=0.86 R=0.90 F1=0.88 Brier=0.112
+B_data2txt O   raw@0.50  n=885 miss=0 AUROC=0.872 [0.846,0.897] AP=0.891 t=0.500 P=0.74 R=0.97 F1=0.84 Brier=0.190
+B_data2txt O   tuned_N50 n=885 miss=0 AUROC=0.872 [0.846,0.897] AP=0.891 t=0.317 P=0.86 R=0.89 F1=0.87 Brier=0.149
+B_data2txt O   tuned_N200 n=885 miss=0 AUROC=0.872 [0.846,0.897] AP=0.891 t=0.314 P=0.89 R=0.83 F1=0.86 Brier=0.147
+{
+ "A_qa_summary:Q4-Q": {
+  "n": 1766,
+  "diff": 0.1604520131678906,
+  "lo": 0.11524373633702312,
+  "hi": 0.20426699625791897
+ },
+ "A_qa_summary:T-Q": {
+  "n": 1766,
+  "diff": 0.10061618975267994,
+  "lo": 0.06119821056702064,
+  "hi": 0.14113867733115074
+ },
+ "A_qa_summary:J-Q": {
+  "n": 1766,
+  "diff": 0.39954313328268765,
+  "lo": 0.35367306255287223,
+  "hi": 0.44221910762902644
+ },
+ "A_qa_summary:O-Q": {
+  "n": 1766,
+  "diff": 0.3690544019583015,
+  "lo": 0.3228455674903039,
+  "hi": 0.4126486893320433
+ },
+ "B_data2txt:Q4-Q": {
+  "n": 885,
+  "diff": 0.4167881840878462,
+  "lo": 0.3687988432942149,
+  "hi": 0.464579238873107
+ },
+ "B_data2txt:T-Q": {
+  "n": 885,
+  "diff": 0.25018503789134144,
+  "lo": 0.19754640672906182,
+  "hi": 0.3031981300155708
+ },
+ "B_data2txt:J-Q": {
+  "n": 885,
+  "diff": 0.5450166810278165,
+  "lo": 0.5036699449810036,
+  "hi": 0.5887739866431951
+ },
+ "B_data2txt:O-Q": {
+  "n": 885,
+  "diff": 0.49332758887342304,
+  "lo": 0.44326598416572355,
+  "hi": 0.5424182180306955
+ }
+}
+L_label_budget_200                         Q       n=200 tasks=186 AUROC=0.486 [0.399,0.575]
+L_label_budget_200                         Q4      n=200 tasks=186 AUROC=0.564 [0.475,0.651]  gap vs Q +0.078 [-0.024,+0.180]
+L_label_budget_200                         T       n=200 tasks=186 AUROC=0.534 [0.448,0.621]  gap vs Q +0.048 [-0.058,+0.144]
+L_label_budget_200                         J       n=200 tasks=186 AUROC=0.889 [0.829,0.939]  gap vs Q +0.403 [+0.296,+0.502]
+L_label_budget_200                         O       n=200 tasks=186 AUROC=0.881 [0.827,0.931]  gap vs Q +0.395 [+0.289,+0.491]
+A+L                                        Q       n=1966 tasks=486 AUROC=0.521 [0.487,0.553]
+A+L                                        Q4      n=1966 tasks=486 AUROC=0.670 [0.640,0.699]  gap vs Q +0.149 [+0.107,+0.192]
+A+L                                        T       n=1966 tasks=486 AUROC=0.614 [0.582,0.642]  gap vs Q +0.093 [+0.056,+0.129]
+A+L                                        J       n=1966 tasks=486 AUROC=0.919 [0.900,0.937]  gap vs Q +0.398 [+0.357,+0.439]
+A+L                                        O       n=1966 tasks=486 AUROC=0.892 [0.872,0.911]  gap vs Q +0.371 [+0.331,+0.412]
+ALL                                        Q       n=2851 tasks=636 AUROC=0.483 [0.457,0.509]
+ALL                                        Q4      n=2851 tasks=636 AUROC=0.788 [0.768,0.807]  gap vs Q +0.305 [+0.276,+0.335]
+ALL                                        T       n=2851 tasks=636 AUROC=0.693 [0.670,0.715]  gap vs Q +0.211 [+0.179,+0.242]
+ALL                                        J       n=2851 tasks=636 AUROC=0.938 [0.927,0.947]  gap vs Q +0.455 [+0.425,+0.483]
+ALL                                        O       n=2851 tasks=636 AUROC=0.909 [0.897,0.920]  gap vs Q +0.426 [+0.396,+0.455]

@@ -1,0 +1,63 @@
+{
+  "ragtruth_commit": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+  "seed": 0,
+  "dropped": {
+    "implicit_true_only": 654
+  },
+  "splits": {
+    "train": {
+      "n": 9325,
+      "n_sources": 1630,
+      "failure_rate": 0.277,
+      "by_task": {
+        "Summary": 4656,
+        "QA": 4669
+      },
+      "median_tokens": 612,
+      "max_tokens": 2751
+    },
+    "label_budget_50": {
+      "n": 50,
+      "n_sources": 48,
+      "failure_rate": 0.24,
+      "by_task": {
+        "QA": 22,
+        "Summary": 28
+      },
+      "median_tokens": 613,
+      "max_tokens": 2329
+    },
+    "label_budget_200": {
+      "n": 200,
+      "n_sources": 186,
+      "failure_rate": 0.27,
+      "by_task": {
+        "QA": 95,
+        "Summary": 105
+      },
+      "median_tokens": 640,
+      "max_tokens": 2329
+    },
+    "test_qa_summary": {
+      "n": 1766,
+      "n_sources": 300,
+      "failure_rate": 0.187,
+      "by_task": {
+        "Summary": 892,
+        "QA": 874
+      },
+      "median_tokens": 586,
+      "max_tokens": 2387
+    },
+    "test_data2txt": {
+      "n": 885,
+      "n_sources": 150,
+      "failure_rate": 0.637,
+      "by_task": {
+        "Data2txt": 885
+      },
+      "median_tokens": 965,
+      "max_tokens": 1855
+    }
+  }
+}

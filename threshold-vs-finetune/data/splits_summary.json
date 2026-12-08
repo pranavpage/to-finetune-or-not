@@ -1,0 +1,102 @@
+{
+  "tau_bench_commit": "59a200c6d575d595120f1cb70fea53cef0632f6b",
+  "seed": 0,
+  "tokenizer": "Qwen/Qwen3-1.7B",
+  "max_state_tokens": 8000,
+  "train_tasks": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18,
+    20,
+    21,
+    23,
+    27,
+    28,
+    29,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    49
+  ],
+  "test_airline_tasks": [
+    2,
+    8,
+    13,
+    16,
+    19,
+    22,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32,
+    37,
+    44,
+    48
+  ],
+  "splits": {
+    "train": {
+      "n": 420,
+      "n_tasks": 35,
+      "failure_rate": 0.519,
+      "n_cut_at_8k": 31,
+      "median_tokens_full": 3396,
+      "max_tokens_full": 13335
+    },
+    "label_budget_50": {
+      "n": 50,
+      "n_tasks": 31,
+      "failure_rate": 0.56,
+      "n_cut_at_8k": 6,
+      "median_tokens_full": 3572,
+      "max_tokens_full": 13335
+    },
+    "label_budget_200": {
+      "n": 200,
+      "n_tasks": 35,
+      "failure_rate": 0.515,
+      "n_cut_at_8k": 17,
+      "median_tokens_full": 3349,
+      "max_tokens_full": 13335
+    },
+    "test_airline": {
+      "n": 180,
+      "n_tasks": 15,
+      "failure_rate": 0.633,
+      "n_cut_at_8k": 15,
+      "median_tokens_full": 4253,
+      "max_tokens_full": 19575
+    },
+    "test_retail": {
+      "n": 400,
+      "n_tasks": 112,
+      "failure_rate": 0.5,
+      "n_cut_at_8k": 33,
+      "median_tokens_full": 4824,
+      "max_tokens_full": 18733
+    }
+  }
+}

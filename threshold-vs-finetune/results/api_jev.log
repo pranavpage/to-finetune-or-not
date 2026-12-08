@@ -1,0 +1,18 @@
+jev-1.14: 780 calls, ~3.76M input tokens, expected cost ~$0.158 (spent so far on all API models: $0.000)
+  1/780 spent=$0.0003 errors=0 last=0.6 
+  51/780 spent=$0.0096 errors=0 last=0.97 
+  101/780 spent=$0.0188 errors=0 last=0.27 
+  151/780 spent=$0.0275 errors=0 last=0.86 
+  201/780 spent=$0.0362 errors=0 last=0.3 
+  251/780 spent=$0.0439 errors=0 last=0.17 
+  301/780 spent=$0.0551 errors=0 last=0.51 
+  351/780 spent=$0.0665 errors=0 last=0.89 
+  401/780 spent=$0.0776 errors=0 last=0.16 
+  451/780 spent=$0.0875 errors=0 last=0.56 
+  501/780 spent=$0.0951 errors=0 last=0.33 
+  551/780 spent=$0.1068 errors=0 last=0.47 
+  601/780 spent=$0.1195 errors=0 last=0.18 
+  651/780 spent=$0.1319 errors=0 last=0.49 
+  701/780 spent=$0.1425 errors=0 last=0.57 
+  751/780 spent=$0.1525 errors=0 last=0.26 
+done. total API spend so far: $0.1606; missing after retries: 0

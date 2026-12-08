@@ -1,0 +1,10 @@
+id,test_set,label,direction,auto_tags,in_top10_lists
+gpt-4o-airline-t8-r2,A_airline,1,FN,missed_action;wrong_information,2
+gpt-4o-airline-t22-r3,A_airline,1,FN,missed_action,1
+gpt-4o-airline-t16-r2,A_airline,1,FN,missed_action,2
+gpt-4o-retail-t92-r3,B_retail,1,FN,missed_action,3
+sonnet-35-new-airline-t13-r5,A_airline,0,FP,,3
+sonnet-35-new-airline-t24-r1,A_airline,0,FP,,3
+sonnet-35-new-airline-t24-r3,A_airline,0,FP,,2
+gpt-4o-retail-t27-r1,B_retail,0,FP,,1
+gpt-4o-retail-t27-r3,B_retail,0,FP,,2
